@@ -5,5 +5,4 @@ target/
 *.iml
 .vscode/
 logs/
-poll_*.json
 cleanup.py

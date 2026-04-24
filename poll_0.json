@@ -1,0 +1,21 @@
+{
+  "regNo": "RA2311033010085",
+  "pollIndex": 0,
+  "totalPolls": 12,
+  "events": [
+    {
+      "roundId": "R1",
+      "participant": "Diana",
+      "score": 200
+    },
+    {
+      "roundId": "R1",
+      "participant": "Ethan",
+      "score": 155
+    }
+  ],
+  "meta": {
+    "hint": "Rounds and scores may repeat across polls. Handle them correctly.",
+    "totalPollsRequired": 10
+  }
+}

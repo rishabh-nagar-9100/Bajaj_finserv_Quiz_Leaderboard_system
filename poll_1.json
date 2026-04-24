@@ -1,0 +1,16 @@
+{
+  "regNo": "RA2311033010085",
+  "pollIndex": 1,
+  "totalPolls": 13,
+  "events": [
+    {
+      "roundId": "R1",
+      "participant": "Fiona",
+      "score": 180
+    }
+  ],
+  "meta": {
+    "hint": "Rounds and scores may repeat across polls. Handle them correctly.",
+    "totalPollsRequired": 10
+  }
+}
